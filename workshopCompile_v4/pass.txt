@@ -1,0 +1,9 @@
+photo <dog>
+admin_users
+admin123@gmail.com
+123
+
+photo <cat>
+staff_users
+staff123@gmail.com
+123
